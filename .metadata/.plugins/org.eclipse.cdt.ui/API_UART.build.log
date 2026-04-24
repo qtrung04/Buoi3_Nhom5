@@ -1,0 +1,10 @@
+11:44:07 **** Incremental Build of configuration Debug for project API_UART ****
+make -j12 all 
+arm-none-eabi-size  API_UART.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4004	     36	   1572	   5612	   15ec	API_UART.elf
+Finished building: default.size.stdout
+ 
+
+11:44:07 Build Finished. 0 errors, 0 warnings. (took 168ms)
+

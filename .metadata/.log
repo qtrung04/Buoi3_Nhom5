@@ -1,0 +1,33 @@
+!SESSION 2026-04-18 09:26:58.706 -----------------------------------------------
+eclipse.buildId=Version 1.16.1
+java.version=17.0.11
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=vi_VN
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data D:\SV\Code\STM32\Buoi3_Nhom5
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-04-18 09:27:03.893
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-18 09:27:03.900
+!MESSAGE Log4j2 initialized with config file D:\SV\Code\STM32\Buoi3_Nhom5\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-18 09:27:07.485
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-18 09:30:05.223
+!MESSAGE Indexed 'API_UART' (3 sources, 53 headers) in 1.5 sec: 1,950 declarations; 2,836 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-18 09:34:17.219
+!MESSAGE Indexed 'API_UART' (3 sources, 53 headers) in 0.336 sec: 1,950 declarations; 2,836 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-18 09:35:54.806
+!MESSAGE Indexed 'API_UART' (3 sources, 53 headers) in 0.182 sec: 1,950 declarations; 2,836 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-18 11:16:12.707
+!MESSAGE Indexed 'USART' (3 sources, 53 headers) in 0.262 sec: 1,950 declarations; 2,836 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-18 11:30:23.888
+!MESSAGE Indexed 'USART' (3 sources, 53 headers) in 0.161 sec: 1,950 declarations; 2,836 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-18 11:34:00.814
+!MESSAGE Indexed 'USART' (3 sources, 53 headers) in 0.166 sec: 1,950 declarations; 2,836 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)

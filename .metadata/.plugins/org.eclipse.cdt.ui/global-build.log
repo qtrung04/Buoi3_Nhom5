@@ -1,0 +1,21 @@
+11:44:04 **** Incremental Build of configuration Debug for project API_UART ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"D:/SV/Year 3, Season 2/Thực tập cơ sở/STM32_Nucleo-F401RE/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "API_UART.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"D:\SV\Code\STM32\Buoi3_Nhom5\API_UART\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="API_UART.map" -Wl,--gc-sections -static -L"D:\SV\Year 3, Season 2\Thực tập cơ sở\STM32_Nucleo-F401RE\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: API_UART.elf
+ 
+arm-none-eabi-size  API_UART.elf 
+arm-none-eabi-objdump -h -S API_UART.elf  > "API_UART.list"
+   text	   data	    bss	    dec	    hex	filename
+   4004	     36	   1572	   5612	   15ec	API_UART.elf
+Finished building: default.size.stdout
+ 
+Finished building: API_UART.list
+ 
+11:44:07 **** Incremental Build of configuration Debug for project API_UART ****
+make -j12 all 
+arm-none-eabi-size  API_UART.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4004	     36	   1572	   5612	   15ec	API_UART.elf
+Finished building: default.size.stdout
+ 
